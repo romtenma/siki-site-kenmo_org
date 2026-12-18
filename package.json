@@ -23,7 +23,7 @@
       "createThread": true
     },
     "homepage": "https://kenmo.org/",
-    "repository": "https://github.com/romtenma/siki-site-kenmo_org"
+    "repository": "https://github.com/sikiapp/siki-site-kenmo_org"
   },
   "scripts": {
     "build": "esbuild src/index.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist/index.js",
