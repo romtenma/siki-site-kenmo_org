@@ -2,8 +2,8 @@ import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runArchive, runCreateThread, runReply, runResolveUrl, runThread, runThreadList } from 'siki-site-plugin-sdk/testing'
-import type { FetchInit } from 'siki-site-plugin-sdk'
+import { createTestContext, readManifest, runArchive, runCreateThread, runReply, runResolveUrl, runThread, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
+import type { FetchInit } from '@romtenma/siki-site-plugin-sdk'
 import plugin, { datUrl, kakoUrl, splitThreadTitle, WAREHOUSE_KEY, writeUrl } from '../src/index'
 
 // lastmodify.txt, subject.txt, SETTING.TXT, the dat and the warehouse here are written in

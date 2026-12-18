@@ -9,7 +9,7 @@
 // (sites kenmo.org and 00c.org) continue.
 //
 // Reading: SETTING.TXT, lastmodify.txt (subject.txt when it cannot be read) and the dat in
-// Shift_JIS, with the parts in siki-site-plugin-sdk/bbs2ch. A reporter's name at the end
+// Shift_JIS, with the parts in @romtenma/siki-site-plugin-sdk/bbs2ch. A reporter's name at the end
 // of a title ("… [xxx★]") becomes the thread's author, as the built-in did. A dat that has
 // gone to the past log is redirected to /<board>/kako/…; the past-log warehouse is
 // /<board>/dat/9244000000.dat.
@@ -19,10 +19,10 @@
 import type {
   ArchivePage, BoardInfo, BoardRef, PostContext, PostDraft, PostResult, SiteContext,
   SitePlugin, SiteRef, ThreadDraft, ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow,
-} from 'siki-site-plugin-sdk'
+} from '@romtenma/siki-site-plugin-sdk'
 import {
   boardInfoOf, decodeEntities, kakoPath, parseDat, parseSetting, parseSubject, plainText, postForm, readDat, sendPost,
-} from 'siki-site-plugin-sdk/bbs2ch'
+} from '@romtenma/siki-site-plugin-sdk/bbs2ch'
 
 export const HOSTS = ['kenmo.org', '00c.org']
 const ENCODING = 'cp932'
